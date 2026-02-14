@@ -1,0 +1,68 @@
+Python 3.13.2 (tags/v3.13.2:4f8bb39, Feb  4 2025, 15:23:48) [MSC v.1942 64 bit (AMD64)] on win32
+Type "help", "copyright", "credits" or "license" for more information.
+>>> longueur = 0
+>>> nb_mots = 0
+>>> nb_voyelles = 0
+>>> voyelles = "aeiouyAEIOUY"
+>>> caractere = input("entrez un caractere :")
+entrez un caractere :B
+>>> while caractere != ".":
+...     longueur += 1
+...     if caractere == " ":
+...         nb_mots += 1
+...     if caractere in voyelles:
+...         nb_voyelles += 1
+...     caractere = input("entrez un caractere :")
+... nb_mots += 1
+... print("longueur :", longueur)
+... print("Nombre de mots:", nb_mots)
+... print("Nombre de voyelles :", nb_voyelles)
+...
+...
+enentrez un caractere :B
+entrez un caractere :o
+entrez un caractere :n
+entrez un caractere :j
+entrez un caractere :o
+entrez un caractere :u
+entrez un caractere :r
+entrez un caractere :.
+longueur : 8
+Nombre de mots: 1
+Nombre de voyelles : 3
+>>> caractere = input("entrez un caractere :")
+entrez un caractere :B
+>>> while caractere != ".":
+...     longueur += 1
+...     if caractere == " ":
+...         nb_mots += 1
+...     if caractere in voyelles:
+...         nb_voyelles += 1
+...     caractere = input("entrez un caractere :")
+... nb_mots += 1
+... print("longueur :", longueur)
+... print("Nombre de mots:", nb_mots)
+... print("Nombre de voyelles :", nb_voyelles)
+...
+entrez un caractere :B
+entrez un caractere :o
+entrez un caractere :n
+entrez un caractere :j
+entrez un caractere :o
+entrez un caractere :u
+entrez un caractere :r
+entrez un caractere :t
+entrez un caractere :o
+entrez un caractere :u
+entrez un caractere :t
+entrez un caractere :l
+entrez un caractere :e
+entrez un caractere :m
+entrez un caractere :o
+entrez un caractere :n
+entrez un caractere :d
+entrez un caractere :e
+entrez un caractere :.
+longueur : 27
+Nombre de mots: 2
+Nombre de voyelles : 11
